@@ -5,8 +5,7 @@ WORKDIR /usr/src/app
 # See exact list of files in .dockerignore
 ADD . /usr/src/app/
 
-RUN pip install --no-cache-dir -r requirements.txt && \
-    pip install --no-cache-dir gunicorn
+RUN pip install --no-cache-dir -r requirements.txt
 
 EXPOSE 80
 
