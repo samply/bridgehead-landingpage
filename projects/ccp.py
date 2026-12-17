@@ -1,6 +1,9 @@
-from common import Service, ServiceGroup, ServiceType
+from common import Contact, Service, ServiceGroup, ServiceType
 
 projectname_friendly = "Clinical Communication Platform"
+
+contact = Contact("CCP Support", "support-ccp@dkfz-heidelberg.de",
+                  wiki="https://wiki.verbis.dkfz.de/display/CCPIT/Zentrale+CCP+Ansprechpartner*innen")
 
 services = [
     Service(ServiceGroup.PSEUDONYMIZATION, "Zentraler Kontrollnummernerzeuger", "https://dktk-kne.kgu.de", ServiceType.CENTRAL),

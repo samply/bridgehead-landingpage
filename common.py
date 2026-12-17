@@ -1,4 +1,6 @@
+from dataclasses import dataclass
 from enum import Enum
+from typing import Optional
 
 
 class ServiceType(Enum):
@@ -14,9 +16,16 @@ class ServiceGroup(Enum):
     NEGOTIATION = 5
 
 
+@dataclass
 class Service:
-    def __init__(self, group, name, url, type):
-        self.group = group
-        self.name = name
-        self.url = url
-        self.type = type
+    group: ServiceGroup
+    name: str
+    url: str
+    type: ServiceType
+
+
+@dataclass
+class Contact:
+    label: str
+    email: str
+    wiki: Optional[str] = None

@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+.dockerignore
+.idea
+.pytest_cache
+.venv
+venv
+**/__pycache__
+**/.DS_Store
+Dockerfile
+README.md
+requirements-dev.txt
+pytest.ini
+tests
